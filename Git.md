@@ -59,7 +59,7 @@ git push origin <branch-name>
 Remove origin branches that were deleted remotely 
 ```shell
 git remote prune origin
-git fetch —prune
+git fetch --prune
 ```
 
 Check working tree is clean
