@@ -54,3 +54,21 @@ console.exampleVoid(msg);
 
 ```
 ### Classes
+
+Example class:
+
+```typescript
+class OrderLogic {
+    constructor(public order: IOrder) { }
+    getOrderTotal(): number {
+        let sum: number = 0;
+        for (let orderDetail of
+this.order.orderDetails)
+        {
+            sum += orderDetail.price;
+        }
+        return sum;
+    }
+}
+
+```
