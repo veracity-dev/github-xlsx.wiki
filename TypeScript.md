@@ -26,6 +26,15 @@ let exampleArray1: string[] = ['index1', 'index2'];
 let exampleArray2: Array<number> = [1,3];
 let exampleArray3: number[] = [2,4];
 
+//Enum
+enum exampleEnum{
+ RED,
+ GREEN,
+ BLUE,
+}
+let exampleEnum: exampleEnum = exampleEnum.GREEN;
+console.log('exampleEnum :: ${typeof exampleEnum}');
+
 //Null
 let exampleNull: number = null;
 
