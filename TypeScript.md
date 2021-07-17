@@ -23,18 +23,10 @@ let exampleAny: any = "Can be anything";
 
 //Array
 let exampleArray: string[] = ['item1', 'item2'];
-```
 
-Assigning a Null Value 
-
-```typescript
 //Null
 let exampleNull: number = null;
-```
 
-Assigning a Tuple
-
-```typescript
 //Tuple
 let exampleTuple: [string, number];
 ```
@@ -42,6 +34,7 @@ let exampleTuple: [string, number];
 Assigning Constant
 
 ```typescript
+//const can be used instead of let in above types
 const exampleConstNum: number = 99;
 const exampleConstString: string = "Value";
 ```
