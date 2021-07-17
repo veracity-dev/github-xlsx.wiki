@@ -27,12 +27,12 @@ let exampleArray2: Array<number> = [1,3];
 let exampleArray3: number[] = [2,4];
 
 //Enum
-enum exampleEnum{
+enum color{
  RED,
  GREEN,
  BLUE,
 }
-let exampleEnum: exampleEnum = exampleEnum.GREEN;
+let exampleEnum: color = color.GREEN;
 console.log('exampleEnum :: ${typeof exampleEnum}');
 
 //Null
