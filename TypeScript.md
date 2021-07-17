@@ -22,7 +22,9 @@ let exampleDate: Date = new Date(2021, 7, 17);
 let exampleAny: any = "Can be anything";
 
 //Array
-let exampleArray: string[] = ['item1', 'item2'];
+let exampleArray1: string[] = ['item1', 'item2'];
+let exampleArray2: Array<number> = [1,3];
+let exampleArray3: number[] = [2,4];
 
 //Null
 let exampleNull: number = null;
