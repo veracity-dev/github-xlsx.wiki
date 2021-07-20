@@ -77,7 +77,7 @@ this.order.orderDetails)
 }
 
 ```
-
+```shell
 ## Installation 
 
 npm install TypeScript
@@ -95,7 +95,7 @@ npm install TypeScript
 
 ### Expect an error on the next line
 // @ts-expect-error
-
+```
 ## Operators
 
 ### &&=
