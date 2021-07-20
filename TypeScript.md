@@ -77,23 +77,28 @@ this.order.orderDetails)
 }
 
 ```
-```shell
-## Installation 
 
+## Installation 
+```shell
 npm install TypeScript
+```
 
 ## Compiler comments
 
 ### Don’t check this file
+```shell
 // @ts-nocheck
-
+```
 ### Check this file (JS)
+```shell
 // @ts-check
-
+```
 ### Ignore the next line
+```shell
 // @ts-ignore
-
+```
 ### Expect an error on the next line
+```shell
 // @ts-expect-error
 ```
 ## Operators
