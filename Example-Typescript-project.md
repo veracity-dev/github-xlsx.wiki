@@ -1,4 +1,5 @@
 ## CLI Calculator Tutorial - Typescript Project for Beginners
+[Tutorial](https://www.youtube.com/watch?v=L02BfvA7mgA)
 
 ```ts
 import { question } from "readline-sync";
