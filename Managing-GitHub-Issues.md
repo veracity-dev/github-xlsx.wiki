@@ -43,17 +43,17 @@ gh issue list -l "bug"
 ```
 gh issue view "Issue number"
 ```
-* ### CREATING A ISSUE
+* ### CREATING AN ISSUE
 ```
 gh issue create
 ```
 * After we created an issue we are able to set a "Title" and a "Body" to our issue.
 
-* ### CREATING A ISSUE WITH A "TITLE" & "BODY" 
+* ### CREATING AN ISSUE WITH A "TITLE" & "BODY" 
 ```
 gh issue create -t "Title" -b "Body"
 ```
-* ### CREATING A ISSUE IN THE BROWSER 
+* ### CREATING AN ISSUE IN THE BROWSER 
 ```
 gh issue create --web
 ```
