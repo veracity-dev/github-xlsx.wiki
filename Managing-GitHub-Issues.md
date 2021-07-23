@@ -3,17 +3,23 @@ You can install the GitHub CLI via this link
 [GitHub CLI](https://cli.github.com/)
 
 # Setup GitHub environment after the installation
-* Go to your cmd.exe 
-* Type following commands on CLI.
+* ## Go to your cmd.exe (Command prompt on windows)
 
+# Type following commands on CLI.
 * ### Check GitHub CLI works fine on our computer
 ```
 gh
 ```
+
 * ### Connect our GitHub account to CLI
 ```
 gh auth login
 ```
+* ### How to find the GitHub CLI version
+```
+gh --version
+```
+
 # Managing GitHub Issues.
 
 * ### To check all issues (See all the issues in a particular repo) 
