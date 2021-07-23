@@ -59,3 +59,21 @@ function calculate(firstNum:number,operator:Operator,secondNum:number){
 }
 main();
 ```
+
+## Use the below commands to Convert and run the code
+
+Below code is used to convert the TypeScript to JavaScript
+```
+tsc index.ts
+```
+index.ts is used because the above TypeScript code is written in an index.ts file
+
+To Run the code
+```
+node index.js
+```
+
+
+Sample output is shown below
+
+<img src = "https://github.com/mathee00/hello-world/blob/main/Images/Sample%20output%20of%20TypeScript%20project.PNG" width = "700">
