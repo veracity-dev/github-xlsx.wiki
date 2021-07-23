@@ -57,7 +57,7 @@ gh issue create -t "Title" -b "Body"
 ```
 gh issue create --web
 ```
-* ### DELEATING THE ISSUE
+* ### DELETING THE ISSUE
 ```
 gh issue delete "Issue Number"
 ```
