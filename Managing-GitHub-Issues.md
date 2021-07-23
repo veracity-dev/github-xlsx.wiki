@@ -10,6 +10,8 @@ You can install the GitHub CLI via this link
 ```
 gh
 ```
+<img src = "https://github.com/mathee00/hello-world/blob/main/Images/Successful%20installation.PNG" width = "300">
+
 
 * ### Connect our GitHub account to CLI
 ```
