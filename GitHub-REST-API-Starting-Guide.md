@@ -58,7 +58,6 @@ Eg:
 
 ## References 
 
-* [Introduction to GitHub APIs](https://www.loginradius.com/blog/async/github-api/)
 * [GitHub REST API](https://docs.github.com/en/rest)
 
 
