@@ -1,6 +1,6 @@
 # What is GitHub REST API?
 
-GitHub API allows allows user to interact with GitHub by creating and managing repositories, branches, issues, pull requests, and etc. And also by using the Authenticating Tokens user can do some more actions.
+GitHub API allows allows user to interact with GitHub by creating and managing repositories, branches, issues, pull requests, and etc. And also by using the Authenticating Tokens user can do some more advance actions.
 
 ## Preparation
 
