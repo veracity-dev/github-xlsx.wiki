@@ -63,7 +63,7 @@ width = "700">
 
 * [GitHub REST API](https://docs.github.com/en/rest)
 
-##Some useful Links on REST APIs and APIs
+## Some useful Links on REST APIs and APIs
 
 * [What is REST API ?](https://www.youtube.com/watch?v=SLwpqD8n3d0)
 
